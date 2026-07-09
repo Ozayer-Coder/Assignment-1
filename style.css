@@ -21,6 +21,21 @@ li {
     font-weight: bold;
     line-height: 24px;
 }
+h2{
+    font-size: 80px;
+    color: #ffffff;
+    line-height: 80px;
+    letter-spacing: -3.2px;
+}
+p{
+    font-size: 22px;
+    line-height: 24px;
+    color: #ffffff;
+    width: 45%;
+    margin: 30px auto;
+    font-weight: 300;
+    
+}
 /* common classes end  */
 header {
   padding: 20px 80px;
@@ -38,3 +53,29 @@ nav {
   gap: 15px;
 }
 
+.hero-parent{
+    background-image: url(./images/banner.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    height: 750px;
+    justify-content: space-around;
+    text-align: center;
+    gap: 300px;
+    padding: 80px;
+}
+
+.hero-btn{
+    width: 282px;
+    height: 74px;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background-color: #1D4ED8;
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: bold;
+    line-height: 24px;
+}
