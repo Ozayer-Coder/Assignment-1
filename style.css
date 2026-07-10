@@ -5,7 +5,6 @@
 }
 /* common classes  */
 li {
-  color: #575757;
   font-size: 16px;
   line-height: 23px;
 }
@@ -20,6 +19,7 @@ li {
   font-size: 16px;
   font-weight: bold;
   line-height: 24px;
+  cursor: pointer;
 }
 h2 {
   font-size: 80px;
@@ -56,8 +56,17 @@ p {
 }
 hr {
   border: none;
-  height: 2px;
+  height: 1px;
   background-color: #e5e7eb;
+}
+.footer-devider {
+  border: none;
+  height: 1px;
+  background-color: #575757;
+}
+a {
+  text-decoration: none;
+  color: #575757;
 }
 /* common classes end  */
 header {
@@ -101,6 +110,7 @@ nav {
   font-size: 24px;
   font-weight: bold;
   line-height: 24px;
+  cursor: pointer;
 }
 .speaker-parent {
   width: 93%;
@@ -208,6 +218,7 @@ nav {
   font-size: 14px;
   line-height: 21px;
   font-weight: 500;
+  cursor: pointer;
 }
 .card-3-btn {
   border: 1px solid #0d1b2a;
@@ -218,6 +229,7 @@ nav {
   font-size: 14px;
   line-height: 21px;
   font-weight: 500;
+  cursor: pointer;
 }
 .spetial-p {
   font-size: 13px;
@@ -253,11 +265,84 @@ nav {
 }
 .special-card-btn {
   padding: 11px 0;
-  color: #FFFFFF;
+  color: #ffffff;
   border-radius: 8px;
   background-color: #2563eb;
   font-size: 14px;
   line-height: 21px;
   font-weight: 500;
   border: none;
+  cursor: pointer;
+}
+footer {
+  padding: 56px 60px 32px;
+  background-color: #0d1b2a;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20px;
+}
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+}
+.footer-links {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+.footer-bottom {
+  text-align: center;
+}
+.wall-head {
+  text-align: center;
+}
+
+.wall-description {
+  font-size: 20px;
+  font-weight: bold;
+  color: #575757;
+  line-height: 27.5px;
+  margin-bottom: 56px;
+}
+.wall-box-heading{
+font-size: 24px;
+color: #1d4ed8;
+font-weight: 700;
+margin-bottom: 16px;
+}
+.wall-box-parent{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  padding: 50px;
+  justify-content: space-between;
+  gap: 24px;
+  }
+.wall-box {
+  border: 1px solid #e5e7eb;
+  border-top: 6px solid #2563eb;
+  border-radius: 16px;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  background-color: #FFFFFF;
+  text-align: left;
+}
+.wall-heading {
+  font-size: 56px;
+  font-weight: bold;
+  line-height: 64.4px;
+  color: #000102;
+  margin-bottom: 20px;
+}
+.wall-parent {
+  width: 93%;
+  margin: 96px auto 30px;
+
+  padding: 100px 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 60px;
 }

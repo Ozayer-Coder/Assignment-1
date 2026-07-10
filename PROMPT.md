@@ -1,0 +1,1 @@
+Act yourself as the best web-engineer. Your task is to help me to create a new section for my project. The section isn't given by the designer, I will make it My self. The section must stay relevant to the DevConf 2026 theme (e.g. Sponsors, Venue, FAQ, Newsletter Signup, Hackathon Details, Past Highlights, Job Board, etc.). So give me a section idea as unique as possible.
